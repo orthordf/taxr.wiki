@@ -10,7 +10,7 @@
 * TaxoGraph
 
 # 更新
-taxonomy.ttlの更新
+taxonomy.ttl
 ```
 $ curl -LOR http://ddbj.nig.ac.jp/ontologies/taxonomy.ttl
 $ bak taxonomy.ttl
